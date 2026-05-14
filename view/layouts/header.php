@@ -16,9 +16,15 @@
                     <span class="fw-bold">| UNCo - PWD</span>
                 </a>
                 
-                <div class="navbar-nav">
-                    <a class="nav-link text-white fw-semibold" href="ejercicio1.php">Subir archivo</a>
-                </div>
+                <li class="navbar-nav">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Ejercicios
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="ejercicio1.php">Ejercicio1</a></li>
+                        <li><a class="dropdown-item" href="ejercicio3.php">Ejercicio3</a></li>
+                    </ul>
+                </li
             </div>
         </nav>
     </header>
